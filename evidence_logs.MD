@@ -1,8 +1,13 @@
-Claude Desktop main.log evidence around the Umber Finch trigger window
-timestamp: 2026-12-28T21:20:51+01:00
-source: /home/[....]/.config/Claude/logs/main.log
+# Claude Desktop `main.log` Evidence Around the Umber Finch Trigger Window
 
-=== 2026-12-28 00:31-00:32 relevant lines ===
+**Timestamp:** `2026-12-28T21:20:51+01:00`  
+**Source:** `/home/[....]/.config/Claude/logs/main.log`
+
+---
+
+## Relevant lines — 2026-12-28 00:31–00:32
+
+```
 2026-12-28 00:31:21 [info] [remote-tools-device] socket error: Error: net::ERR_FAILED
 2026-12-28 00:31:21 [info] [remote-tools-device] socket closed: 1006 Connection to the network service was lost (net::ERR_FAILED)
 2026-12-28 00:31:21 [info] [remote-tools-device] reconnect #1 in 2467ms
@@ -51,8 +56,13 @@ source: /home/[....]/.config/Claude/logs/main.log
 2026-12-28 00:32:19 [info] [growthbook] next refresh due within 60 min
 2026-12-28 00:32:29 [warn] [account] organization read returned 403
 2026-12-28 00:32:29 [info] [signin] api call with no page named (organizations) was answered with 403
+```
 
-=== all occurrence timestamps of '[account] organization read returned 403' ===
+---
+
+## All occurrence timestamps of `[account] organization read returned 403`
+
+```
 2026-12-26 23:29:18 [warn] [account] organization read returned 403
 2026-12-27 18:41:58 [warn] [account] organization read returned 403
 2026-12-27 22:50:52 [warn] [account] organization read returned 403
@@ -61,8 +71,13 @@ source: /home/[....]/.config/Claude/logs/main.log
 2026-12-28 00:19:12 [warn] [account] organization read returned 403
 2026-12-28 00:21:35 [warn] [account] organization read returned 403
 2026-12-28 00:32:29 [warn] [account] organization read returned 403
+```
 
-=== all [compliance] lines ===
+---
+
+## All `[compliance]` lines
+
+```
 2026-12-26 23:28:40 [info] [compliance] coworkHipaaRestricted at app-ready: unrestricted
 2026-12-26 23:28:51 [info] [compliance] asking the server for the org's policy
 2026-12-27 18:41:18 [info] [compliance] coworkHipaaRestricted at app-ready: unrestricted
@@ -79,9 +94,19 @@ source: /home/[....]/.config/Claude/logs/main.log
 2026-12-28 00:21:11 [info] [compliance] asking the server for the org's policy
 2026-12-28 00:31:51 [info] [compliance] coworkHipaaRestricted at app-ready: unrestricted
 2026-12-28 00:32:09 [info] [compliance] asking the server for the org's policy
+```
 
-=== lines matching umber|finch in main.log ===
+---
+
+## Lines matching `umber|finch` in `main.log`
+
+```
 (none)
+```
 
-Note: the 00:32:29 403 line occurs about 32 seconds after the 00:31:57 account-active log,
-matching the 30-second Umber Finch timer. No umber-finch completion log or store file exists.
+---
+
+## Note
+
+The `00:32:29` 403 line occurs about **32 seconds** after the `00:31:57` account-active log, matching the 30-second Umber Finch timer.  
+No umber-finch completion log or store file exists.
